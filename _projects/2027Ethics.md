@@ -1,9 +1,9 @@
 ---
 layout: project
-title: MAE 3270 Strain gague torque wrench
-description: Designed a Torque wrench for class given certain paramaters 
+title: MA3 4300 ETHICAL ANALYSIS
+description: PREFORMED AN ETHICAL ANALYSIS ON THE 737 MAX CASE 
 technologies: [Ethics]
-image: /assets/images/wrenchcad.png
+image: /assets/images/radio-machine-cad.jpg
 ---
 
 
